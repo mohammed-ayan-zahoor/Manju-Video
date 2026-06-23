@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manju Video — Photography &amp; Videography</title>
+  <meta name="description" content="Manju Video offers professional photography and videography for weddings, corporate events, and candidate shoots. LED wall rental also available.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════════════════════ -->
+  <nav class="nav" id="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Manju Video — Home">Manju Video</a>
+
+      <ul class="nav__links" role="list">
+        <li><a href="#services"     class="nav__link">Services</a></li>
+        <li><a href="gallery.html"  class="nav__link">Gallery</a></li>
+        <li><a href="led-wall.html" class="nav__link">LED Wall</a></li>
+        <li><a href="#testimonials" class="nav__link">Reviews</a></li>
+        <li><a href="#contact"      class="nav__link">Contact</a></li>
+      </ul>
+
+      <button class="nav__hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile full-screen nav -->
+  <nav class="nav__mobile" aria-label="Mobile navigation">
+    <a href="#services"     class="nav__mobile-link">Services</a>
+    <a href="gallery.html"  class="nav__mobile-link">Gallery</a>
+    <a href="led-wall.html" class="nav__mobile-link">LED Wall</a>
+    <a href="#testimonials" class="nav__mobile-link">Reviews</a>
+    <a href="#contact"      class="nav__mobile-link">Contact</a>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════════════
+       01 · HERO — Full-bleed carousel
+  ══════════════════════════════════════════════════════════ -->
+  <section class="hero" aria-label="Hero slideshow">
+
+    <!-- Slides -->
+    <div class="hero__slide active" aria-hidden="false">
+      <img
+        src="https://picsum.photos/seed/manju-hero-a/1920/1080"
+        alt="Wedding photography — warm golden light, couple"
+        loading="eager"
+        fetchpriority="high"
+      >
+    </div>
+    <div class="hero__slide" aria-hidden="true">
+      <img
+        src="https://picsum.photos/seed/manju-hero-b/1920/1080"
+        alt="Portrait photography — elegant studio shoot"
+        loading="lazy"
+      >
+    </div>
+    <div class="hero__slide" aria-hidden="true">
+      <img
+        src="https://picsum.photos/seed/manju-hero-c/1920/1080"
+        alt="Corporate event photography"
+        loading="lazy"
+      >
+    </div>
+
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <!-- Content — left-aligned, bottom of frame -->
+    <div class="hero__content">
+      <span class="hero__label">Photography &amp; Videography</span>
+      <h1 class="hero__headline">Every moment<br>tells a story<br><em>worth keeping</em></h1>
+      <a href="#contact" class="btn-primary" id="hero-cta">Book a Session ↗</a>
+    </div>
+
+    <!-- Carousel controls — bottom right -->
+    <div class="hero__controls" aria-label="Carousel controls">
+      <div class="hero__dots" role="tablist" aria-label="Slide indicators">
+        <button class="hero__dot active" role="tab" aria-label="Slide 1" aria-selected="true"  id="dot-1"></button>
+        <button class="hero__dot"        role="tab" aria-label="Slide 2" aria-selected="false" id="dot-2"></button>
+        <button class="hero__dot"        role="tab" aria-label="Slide 3" aria-selected="false" id="dot-3"></button>
+      </div>
+      <button class="hero__nav-btn hero__nav-btn--prev" aria-label="Previous slide">
+        <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+        </svg>
+      </button>
+      <button class="hero__nav-btn hero__nav-btn--next" aria-label="Next slide">
+        <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       02 · SERVICES — Cream bg, 4-column numbered grid
+  ══════════════════════════════════════════════════════════ -->
+  <section class="services section--light" id="services" aria-labelledby="services-title">
+    <div class="container">
+
+      <header class="services__header">
+        <p class="t-label reveal">What we offer</p>
+        <h2 class="t-display t-display-md mt-sm reveal reveal-d1" id="services-title">
+          Crafted for every occasion
+        </h2>
+      </header>
+
+      <div class="services__grid">
+
+        <article class="service-item reveal">
+          <p class="service-item__num">01</p>
+          <h3 class="service-item__title">Photography</h3>
+          <p class="service-item__desc">
+            Candid, editorial, and posed — from intimate portraits to grand celebrations. We capture the feeling, not just the frame.
+          </p>
+        </article>
+
+        <article class="service-item reveal reveal-d1">
+          <p class="service-item__num">02</p>
+          <h3 class="service-item__title">Videography</h3>
+          <p class="service-item__desc">
+            Cinematic productions that carry the emotion and energy of your most important moments well past the day itself.
+          </p>
+        </article>
+
+        <article class="service-item reveal reveal-d2">
+          <p class="service-item__num">03</p>
+          <h3 class="service-item__title">Corporate Events</h3>
+          <p class="service-item__desc">
+            Polished coverage for conferences, product launches, brand campaigns, and every milestone that matters to your company.
+          </p>
+        </article>
+
+        <article class="service-item reveal reveal-d3">
+          <p class="service-item__num">04</p>
+          <h3 class="service-item__title">LED Wall Rental</h3>
+          <p class="service-item__desc">
+            Transform any venue with stunning LED backdrops. Multiple patterns and sizes available for any event scale.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       03 · STATEMENT SPLIT — Dark left / Image right
+  ══════════════════════════════════════════════════════════ -->
+  <section class="statement-split" aria-label="Our philosophy">
+
+    <div class="statement-split__text section--dark">
+      <p class="t-label reveal" style="color:rgba(245,242,236,0.4)">Our philosophy</p>
+      <h2 class="t-display t-display-lg mt-sm reveal reveal-d1" style="color:var(--text-light)">
+        Capturing moments<br>that last a<br><em>lifetime</em>
+      </h2>
+      <p class="t-body mt-md reveal reveal-d2">
+        Great photography is about more than the perfect shot. It's about the feeling it evokes — years from now, when you look back and relive the moment exactly as it was.
+      </p>
+      <div class="mt-lg reveal reveal-d3">
+        <a href="gallery.html" class="btn-primary btn-primary--light" id="philosophy-cta">View Our Work ↗</a>
+      </div>
+    </div>
+
+    <div class="statement-split__image">
+      <img
+        src="https://picsum.photos/seed/manju-split/900/700"
+        alt="Photographer at work — behind the lens at an event"
+        loading="lazy"
+      >
+      <div class="play-btn" aria-label="Play showreel (placeholder)" role="button">
+        <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M8 5v14l11-7z"/>
+        </svg>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       04 · CANDIDATE THEMES — Cream, 2 large cards
+  ══════════════════════════════════════════════════════════ -->
+  <section class="themes section--light" aria-labelledby="themes-title">
+    <div class="container">
+
+      <header class="themes__header reveal">
+        <p class="t-label">Candidate Gallery</p>
+        <h2 class="t-display t-display-md mt-sm" id="themes-title">Explore our themes</h2>
+        <p class="t-body mt-sm">
+          Two curated styles to present your best, most authentic self — whether you prefer classic elegance or a contemporary editorial look.
+        </p>
+      </header>
+
+      <div class="themes__grid">
+
+        <a href="gallery.html" class="theme-card reveal" id="theme-card-1" aria-label="View Classic Portrait theme gallery">
+          <img
+            src="https://picsum.photos/seed/manju-theme-1/800/1000"
+            alt="Classic Portrait — candidate photography placeholder"
+            loading="lazy"
+          >
+          <div class="theme-card__overlay" aria-hidden="true"></div>
+          <div class="theme-card__content">
+            <p class="theme-card__num">Theme 01</p>
+            <h3 class="theme-card__title">Classic Portrait</h3>
+            <span class="btn-primary mt-sm" style="pointer-events:none;" aria-hidden="true">
+              View Gallery ↗
+            </span>
+          </div>
+        </a>
+
+        <a href="gallery.html" class="theme-card reveal reveal-d2" id="theme-card-2" aria-label="View Contemporary Editorial theme gallery">
+          <img
+            src="https://picsum.photos/seed/manju-theme-2/800/1000"
+            alt="Contemporary Editorial — candidate photography placeholder"
+            loading="lazy"
+          >
+          <div class="theme-card__overlay" aria-hidden="true"></div>
+          <div class="theme-card__content">
+            <p class="theme-card__num">Theme 02</p>
+            <h3 class="theme-card__title">Contemporary<br>Editorial</h3>
+            <span class="btn-primary mt-sm" style="pointer-events:none;" aria-hidden="true">
+              View Gallery ↗
+            </span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       05 · LED WALL TEASER — Dark, edge-to-edge 3-image row
+  ══════════════════════════════════════════════════════════ -->
+  <section class="led-teaser section--dark" aria-labelledby="led-teaser-title">
+
+    <header class="led-teaser__header">
+      <div class="reveal">
+        <p class="t-label" style="color:rgba(245,242,236,0.4)">LED Wall Rental</p>
+        <h2 class="t-display t-display-md mt-sm" style="color:var(--text-light)" id="led-teaser-title">
+          Make your event<br>unforgettable
+        </h2>
+      </div>
+      <a href="led-wall.html" class="btn-primary btn-primary--light reveal reveal-d2" id="led-teaser-cta">
+        See All Patterns ↗
+      </a>
+    </header>
+
+    <!-- Edge-to-edge, no gap -->
+    <div class="led-teaser__images" aria-label="LED wall pattern previews">
+      <div class="led-teaser__image">
+        <img src="https://picsum.photos/seed/manju-led-a/800/600" alt="LED wall pattern — placeholder" loading="lazy">
+        <span class="led-teaser__label">Pattern 01</span>
+      </div>
+      <div class="led-teaser__image">
+        <img src="https://picsum.photos/seed/manju-led-b/800/600" alt="LED wall pattern — placeholder" loading="lazy">
+        <span class="led-teaser__label">Pattern 02</span>
+      </div>
+      <div class="led-teaser__image">
+        <img src="https://picsum.photos/seed/manju-led-c/800/600" alt="LED wall pattern — placeholder" loading="lazy">
+        <span class="led-teaser__label">Pattern 03</span>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       06 · STATS — Cream, hairline-separated numbers
+  ══════════════════════════════════════════════════════════ -->
+  <section class="stats section--light" aria-label="Key achievements">
+    <div class="container">
+      <div class="stats__grid">
+
+        <div class="stat-item reveal">
+          <p class="stat-item__number">500<sup>+</sup></p>
+          <p class="stat-item__label">Events Covered</p>
+        </div>
+
+        <div class="stat-item reveal reveal-d1">
+          <p class="stat-item__number">1200<sup>+</sup></p>
+          <p class="stat-item__label">Happy Clients</p>
+        </div>
+
+        <div class="stat-item reveal reveal-d2">
+          <p class="stat-item__number">10<sup>+</sup></p>
+          <p class="stat-item__label">Years of Experience</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       07 · TESTIMONIALS — Dark, serif quotes
+  ══════════════════════════════════════════════════════════ -->
+  <section class="testimonials section--dark" id="testimonials" aria-labelledby="testimonials-title">
+    <div class="container">
+
+      <header class="testimonials__header">
+        <p class="t-label reveal" style="color:rgba(245,242,236,0.4)">Client Reviews</p>
+        <h2 class="t-display t-display-md mt-sm reveal reveal-d1" style="color:var(--text-light)" id="testimonials-title">
+          What our clients say
+        </h2>
+      </header>
+
+      <div class="testimonials__grid">
+
+        <article class="testimonial-item reveal">
+          <p class="testimonial-item__glyph" aria-hidden="true">"</p>
+          <blockquote>
+            The photos from our wedding are beyond anything we imagined. Manju has a rare gift for catching raw, unscripted moments — the ones that make you emotional every time you look at them.
+          </blockquote>
+          <footer class="testimonial-item__author">
+            <div class="avatar" aria-hidden="true">P</div>
+            <div>
+              <p class="testimonial-item__name">Priya &amp; Arjun</p>
+              <p class="testimonial-item__event">Wedding · 2024</p>
+            </div>
+          </footer>
+        </article>
+
+        <article class="testimonial-item reveal reveal-d1">
+          <p class="testimonial-item__glyph" aria-hidden="true">"</p>
+          <blockquote>
+            We hired Manju Video for our annual corporate event and the results were spectacular. Professional, punctual, and the final film exceeded every expectation we had.
+          </blockquote>
+          <footer class="testimonial-item__author">
+            <div class="avatar" aria-hidden="true">R</div>
+            <div>
+              <p class="testimonial-item__name">Rahul S.</p>
+              <p class="testimonial-item__event">Corporate Event · 2024</p>
+            </div>
+          </footer>
+        </article>
+
+        <article class="testimonial-item reveal reveal-d2">
+          <p class="testimonial-item__glyph" aria-hidden="true">"</p>
+          <blockquote>
+            The LED wall completely transformed our event — easy to work with, great patterns, and the team was incredibly helpful and warm throughout the whole process.
+          </blockquote>
+          <footer class="testimonial-item__author">
+            <div class="avatar" aria-hidden="true">S</div>
+            <div>
+              <p class="testimonial-item__name">Sunita M.</p>
+              <p class="testimonial-item__event">Birthday Event · 2023</p>
+            </div>
+          </footer>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       08 · CTA BAND — Dark, full-width
+  ══════════════════════════════════════════════════════════ -->
+  <section class="cta-band section--dark" id="contact" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band__inner">
+
+        <div class="cta-band__text reveal">
+          <p class="t-label" style="color:rgba(245,242,236,0.4)">Get in touch</p>
+          <h2 class="t-display t-display-lg mt-sm" style="color:var(--text-light)" id="cta-title">
+            Ready to create<br>something beautiful?
+          </h2>
+          <p class="cta-band__sub">
+            Whether it's a wedding, corporate function, or a candidate shoot — let's talk about how we can make it extraordinary.
+          </p>
+        </div>
+
+        <div class="reveal reveal-d2">
+          <a href="mailto:info@manjuvideo.com" class="btn-primary btn-primary--light" id="main-cta">
+            Book a Session Now ↗
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════════════ -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+
+      <div class="footer__grid">
+
+        <!-- Newsletter -->
+        <div>
+          <p class="footer__newsletter-eyebrow">Stay connected</p>
+          <h2 class="footer__newsletter-title">
+            Stay up to date<br>with our latest work
+          </h2>
+          <form class="footer__form" id="newsletter-form-home" novalidate>
+            <input
+              type="email"
+              class="footer__input"
+              placeholder="Your email address"
+              aria-label="Email address for newsletter"
+              autocomplete="email"
+            >
+            <button type="submit" class="footer__form-btn">Subscribe →</button>
+          </form>
+        </div>
+
+        <!-- Links -->
+        <nav aria-label="Footer navigation">
+          <ul class="footer__nav-list" role="list">
+            <li><a href="index.html"         class="footer__nav-link">Home</a></li>
+            <li><a href="gallery.html"        class="footer__nav-link">Gallery</a></li>
+            <li><a href="led-wall.html"       class="footer__nav-link">LED Wall</a></li>
+            <li><a href="#testimonials"       class="footer__nav-link">Reviews</a></li>
+            <li><a href="#contact"            class="footer__nav-link">Contact</a></li>
+            <li><a href="delivery.html"       class="footer__nav-link">Client Access</a></li>
+          </ul>
+        </nav>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__wordmark">Manju Video</p>
+        <p class="footer__copy">© 2025 Manju Video. All rights reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

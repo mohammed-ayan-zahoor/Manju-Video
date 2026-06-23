@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Access — Manju Video</title>
+  <meta name="description" content="Access your delivered photos and videos from Manju Video. Find your name below and click to open your files.">
+  <!-- Deliberately minimal meta — this page is for clients, not search discovery -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════════════════════ -->
+  <nav class="nav" id="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">Manju Video</a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html#services" class="nav__link">Services</a></li>
+        <li><a href="gallery.html"        class="nav__link">Gallery</a></li>
+        <li><a href="led-wall.html"       class="nav__link">LED Wall</a></li>
+        <li><a href="index.html#testimonials" class="nav__link">Reviews</a></li>
+        <li><a href="index.html#contact"  class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <nav class="nav__mobile" aria-label="Mobile navigation">
+    <a href="index.html#services" class="nav__mobile-link">Services</a>
+    <a href="gallery.html"        class="nav__mobile-link">Gallery</a>
+    <a href="led-wall.html"       class="nav__mobile-link">LED Wall</a>
+    <a href="index.html#testimonials" class="nav__mobile-link">Reviews</a>
+    <a href="index.html#contact"  class="nav__mobile-link">Contact</a>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════════════
+       MAIN CONTENT
+  ══════════════════════════════════════════════════════════ -->
+  <main class="delivery-wrap section--light" aria-labelledby="delivery-title">
+    <div class="container">
+
+      <!-- Header -->
+      <div class="reveal">
+        <p class="t-label">Your Files</p>
+        <h1 class="t-display t-display-lg mt-sm" id="delivery-title">Client Access</h1>
+        <p class="t-body mt-sm" style="max-width:520px">
+          Find your name in the list below and click <strong>Access Files</strong> to open your delivered photos and videos. If you can't find your entry or have trouble, please contact us and we'll send the link directly.
+        </p>
+      </div>
+
+      <!-- ── HOW TO UPDATE (visible to Manju, can be hidden later) ── -->
+      <div class="delivery-notice reveal mt-lg">
+        <p class="t-label" style="margin-bottom:0.5rem;font-size:0.65rem">
+          ✏ For Manju — how to add a new client
+        </p>
+        <p>
+          Open <code>delivery.html</code> in any text editor. Find the comment that says
+          <code>&lt;!-- ADD NEW CLIENT ABOVE THIS LINE --&gt;</code> and paste a copy of the
+          template block just above it. Update the client's name, event type &amp; date,
+          and replace <code>#</code> in the <code>href</code> with the real Google Drive link. Save and re-upload.
+        </p>
+      </div>
+
+      <!-- ── CLIENT LIST ────────────────────────────────────────── -->
+      <div class="delivery-list reveal mt-xl" role="list" aria-label="Client file delivery list">
+
+        <!--
+          ╔══════════════════════════════════════════════════════╗
+          ║  COPY THIS BLOCK FOR EACH NEW CLIENT                ║
+          ╠══════════════════════════════════════════════════════╣
+          ║
+          ║  <div class="delivery-item" role="listitem">
+          ║    <div>
+          ║      <p class="delivery-item__name">Full Name Here</p>
+          ║      <p class="delivery-item__meta">Event Type · Month Year</p>
+          ║    </div>
+          ║    <a href="PASTE-DRIVE-LINK-HERE"
+          ║       class="btn-primary"
+          ║       target="_blank"
+          ║       rel="noopener noreferrer"
+          ║       aria-label="Access files for Full Name Here">
+          ║      Access Files ↗
+          ║    </a>
+          ║  </div>
+          ║
+          ╚══════════════════════════════════════════════════════╝
+        -->
+
+        <!-- Sample clients — replace href="#" with real Drive links -->
+
+        <div class="delivery-item" role="listitem" id="client-1">
+          <div>
+            <p class="delivery-item__name">Priya &amp; Arjun Mehta</p>
+            <p class="delivery-item__meta">Wedding · June 2025</p>
+          </div>
+          <a href="#"
+             class="btn-primary"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Access files for Priya and Arjun Mehta">
+            Access Files ↗
+          </a>
+        </div>
+
+        <div class="delivery-item" role="listitem" id="client-2">
+          <div>
+            <p class="delivery-item__name">Rahul Sharma</p>
+            <p class="delivery-item__meta">Corporate Event · May 2025</p>
+          </div>
+          <a href="#"
+             class="btn-primary"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Access files for Rahul Sharma">
+            Access Files ↗
+          </a>
+        </div>
+
+        <div class="delivery-item" role="listitem" id="client-3">
+          <div>
+            <p class="delivery-item__name">Sunita &amp; Family</p>
+            <p class="delivery-item__meta">Birthday Celebration · April 2025</p>
+          </div>
+          <a href="#"
+             class="btn-primary"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Access files for Sunita and Family">
+            Access Files ↗
+          </a>
+        </div>
+
+        <!-- ADD NEW CLIENT ABOVE THIS LINE -->
+
+      </div>
+
+      <!-- Contact note -->
+      <div class="reveal mt-xl" style="padding-top:2rem;border-top:1px solid rgba(201,194,180,0.35)">
+        <p style="font-size:0.85rem;color:var(--text-muted);line-height:1.75">
+          Can't find your files? Reach out at
+          <a href="mailto:info@manjuvideo.com"
+             style="color:var(--text-dark);border-bottom:1px solid var(--divider);padding-bottom:1px;transition:border-color 0.2s ease">
+            info@manjuvideo.com
+          </a>
+          and we'll send your link directly.
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════════════ -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__newsletter-eyebrow">Stay connected</p>
+          <h2 class="footer__newsletter-title">Stay up to date<br>with our latest work</h2>
+          <form class="footer__form" id="newsletter-form-delivery" novalidate>
+            <input type="email" class="footer__input" placeholder="Your email address"
+              aria-label="Email address for newsletter" autocomplete="email">
+            <button type="submit" class="footer__form-btn">Subscribe →</button>
+          </form>
+        </div>
+        <nav aria-label="Footer navigation">
+          <ul class="footer__nav-list" role="list">
+            <li><a href="index.html"              class="footer__nav-link">Home</a></li>
+            <li><a href="gallery.html"             class="footer__nav-link">Gallery</a></li>
+            <li><a href="led-wall.html"            class="footer__nav-link">LED Wall</a></li>
+            <li><a href="index.html#testimonials"  class="footer__nav-link">Reviews</a></li>
+            <li><a href="index.html#contact"       class="footer__nav-link">Contact</a></li>
+            <li><a href="delivery.html"            class="footer__nav-link">Client Access</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__wordmark">Manju Video</p>
+        <p class="footer__copy">© 2025 Manju Video. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Candidate Gallery — Manju Video</title>
+  <meta name="description" content="Browse Manju Video's candidate photo and video gallery — two signature themes across classic portrait and contemporary editorial styles.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════════════════════ -->
+  <nav class="nav" id="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">Manju Video</a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html#services" class="nav__link">Services</a></li>
+        <li><a href="gallery.html"        class="nav__link active">Gallery</a></li>
+        <li><a href="led-wall.html"       class="nav__link">LED Wall</a></li>
+        <li><a href="index.html#testimonials" class="nav__link">Reviews</a></li>
+        <li><a href="index.html#contact"  class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <nav class="nav__mobile" aria-label="Mobile navigation">
+    <a href="index.html#services" class="nav__mobile-link">Services</a>
+    <a href="gallery.html"        class="nav__mobile-link">Gallery</a>
+    <a href="led-wall.html"       class="nav__mobile-link">LED Wall</a>
+    <a href="index.html#testimonials" class="nav__mobile-link">Reviews</a>
+    <a href="index.html#contact"  class="nav__mobile-link">Contact</a>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════════════
+       PAGE HERO
+  ══════════════════════════════════════════════════════════ -->
+  <section class="page-hero section--dark" aria-labelledby="gallery-page-title">
+    <div class="container">
+      <div class="page-hero__inner">
+        <div>
+          <p class="t-label reveal" style="color:rgba(245,242,236,0.4)">Our Work</p>
+          <h1 class="t-display t-display-xl mt-sm reveal reveal-d1" style="color:var(--text-light)" id="gallery-page-title">
+            Candidate<br>Gallery
+          </h1>
+        </div>
+        <p class="page-hero__desc reveal reveal-d2">
+          Two signature themes — Classic Portrait and Contemporary Editorial — crafted to help candidates present their most authentic selves.<br><br>
+          <em style="opacity:0.5;font-style:italic;">[Placeholder — real candidate photos and videos will be placed here.]</em>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       PHOTOS — Edge-to-edge 4-column grid
+  ══════════════════════════════════════════════════════════ -->
+  <section class="section--light" aria-labelledby="photos-title">
+
+    <div class="container" style="padding-top:var(--section-pad); padding-bottom:3rem;">
+      <p class="t-label reveal">Photography</p>
+      <h2 class="t-display t-display-md mt-sm reveal reveal-d1" id="photos-title">Candidate Photos</h2>
+      <p class="t-body mt-sm reveal reveal-d2" style="max-width:480px">
+        Warm, considered, beautifully lit portraits across two themes. Each set delivered within 48 hours of your session.
+      </p>
+    </div>
+
+    <!-- Zero-gap grid — images touch each other directly -->
+    <div class="gallery-grid" aria-label="Candidate photo gallery">
+
+      <div class="gallery-item" id="photo-1">
+        <img src="https://picsum.photos/seed/gal-p-01/600/800" alt="Candidate portrait — Classic Portrait theme, placeholder" loading="lazy">
+        <div class="gallery-item__overlay" aria-hidden="true"></div>
+        <div class="gallery-item__meta">
+          <p class="gallery-item__num">01</p>
+          <p class="gallery-item__title">Classic Portrait</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" id="photo-2">
+        <img src="https://picsum.photos/seed/gal-p-02/600/800" alt="Candidate portrait — Classic Portrait theme, placeholder" loading="lazy">
+        <div class="gallery-item__overlay" aria-hidden="true"></div>
+        <div class="gallery-item__meta">
+          <p class="gallery-item__num">02</p>
+          <p class="gallery-item__title">Classic Portrait</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" id="photo-3">
+        <img src="https://picsum.photos/seed/gal-p-03/600/800" alt="Candidate portrait — Editorial theme, placeholder" loading="lazy">
+        <div class="gallery-item__overlay" aria-hidden="true"></div>
+        <div class="gallery-item__meta">
+          <p class="gallery-item__num">03</p>
+          <p class="gallery-item__title">Editorial</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" id="photo-4">
+        <img src="https://picsum.photos/seed/gal-p-04/600/800" alt="Candidate portrait — Editorial theme, placeholder" loading="lazy">
+        <div class="gallery-item__overlay" aria-hidden="true"></div>
+        <div class="gallery-item__meta">
+          <p class="gallery-item__num">04</p>
+          <p class="gallery-item__title">Editorial</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" id="photo-5">
+        <img src="https://picsum.photos/seed/gal-p-05/600/800" alt="Candidate portrait — Classic Portrait theme, placeholder" loading="lazy">
+        <div class="gallery-item__overlay" aria-hidden="true"></div>
+        <div class="gallery-item__meta">
+          <p class="gallery-item__num">05</p>
+          <p class="gallery-item__title">Classic Portrait</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" id="photo-6">
+        <img src="https://picsum.photos/seed/gal-p-06/600/800" alt="Candidate portrait — Editorial theme, placeholder" loading="lazy">
+        <div class="gallery-item__overlay" aria-hidden="true"></div>
+        <div class="gallery-item__meta">
+          <p class="gallery-item__num">06</p>
+          <p class="gallery-item__title">Editorial</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" id="photo-7">
+        <img src="https://picsum.photos/seed/gal-p-07/600/800" alt="Candidate portrait — Classic Portrait theme, placeholder" loading="lazy">
+        <div class="gallery-item__overlay" aria-hidden="true"></div>
+        <div class="gallery-item__meta">
+          <p class="gallery-item__num">07</p>
+          <p class="gallery-item__title">Classic Portrait</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" id="photo-8">
+        <img src="https://picsum.photos/seed/gal-p-08/600/800" alt="Candidate portrait — Editorial theme, placeholder" loading="lazy">
+        <div class="gallery-item__overlay" aria-hidden="true"></div>
+        <div class="gallery-item__meta">
+          <p class="gallery-item__num">08</p>
+          <p class="gallery-item__title">Editorial</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       VIDEOS — Dark, 2-column grid with play buttons
+  ══════════════════════════════════════════════════════════ -->
+  <section class="section--dark" aria-labelledby="videos-title" style="padding-top:var(--section-pad)">
+
+    <div class="container" style="padding-bottom:3rem;">
+      <p class="t-label reveal" style="color:rgba(245,242,236,0.4)">Videography</p>
+      <h2 class="t-display t-display-md mt-sm reveal reveal-d1" style="color:var(--text-light)" id="videos-title">
+        Candidate Videos
+      </h2>
+      <p class="t-body mt-sm reveal reveal-d2" style="max-width:480px">
+        Short, polished reels — ideal for auditions, profiles, and introductions. Each video edited and delivered within 72 hours.
+        <br><br>
+        <em style="opacity:0.5">[Placeholder — real video thumbnails will be placed here.]</em>
+      </p>
+    </div>
+
+    <!-- Zero-gap grid -->
+    <div class="video-grid" aria-label="Candidate video gallery">
+
+      <div class="video-item" id="video-1">
+        <img src="https://picsum.photos/seed/gal-v-01/900/506" alt="Candidate video 1 — placeholder thumbnail" loading="lazy">
+        <div class="video-item__play" aria-label="Play video 1">
+          <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="video-item" id="video-2">
+        <img src="https://picsum.photos/seed/gal-v-02/900/506" alt="Candidate video 2 — placeholder thumbnail" loading="lazy">
+        <div class="video-item__play" aria-label="Play video 2">
+          <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="video-item" id="video-3">
+        <img src="https://picsum.photos/seed/gal-v-03/900/506" alt="Candidate video 3 — placeholder thumbnail" loading="lazy">
+        <div class="video-item__play" aria-label="Play video 3">
+          <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="video-item" id="video-4">
+        <img src="https://picsum.photos/seed/gal-v-04/900/506" alt="Candidate video 4 — placeholder thumbnail" loading="lazy">
+        <div class="video-item__play" aria-label="Play video 4">
+          <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       INSTAGRAM REELS — Cream placeholder block
+  ══════════════════════════════════════════════════════════ -->
+  <section class="section--light" aria-labelledby="reels-title" style="padding:var(--section-pad) 0">
+    <div class="container">
+
+      <p class="t-label reveal">Instagram Reels</p>
+      <h2 class="t-display t-display-md mt-sm reveal reveal-d1" id="reels-title">Follow our journey</h2>
+      <p class="t-body mt-sm reveal reveal-d2" style="max-width:480px">
+        Short-form reels, behind-the-scenes moments, and highlights from recent shoots.
+      </p>
+
+      <!-- Placeholder block — replace with Instagram embed once handle is confirmed -->
+      <div class="instagram-placeholder reveal mt-xl">
+        <p class="t-label" style="margin-bottom:0.6rem">Instagram Embed Placeholder</p>
+        <p style="font-family:var(--font-display);font-size:1.2rem;color:var(--text-muted)">
+          @manjuvideo <em style="font-size:0.8rem">[confirm handle]</em>
+        </p>
+        <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.75rem;max-width:360px;margin-inline:auto">
+          Replace this block with an official Instagram embed snippet once the handle is confirmed. Alternatively, link directly to the Instagram profile.
+        </p>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+           class="btn-primary mt-lg" id="instagram-link"
+           style="display:inline-flex;margin-top:1.5rem;">
+          View on Instagram ↗
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════════════ -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__newsletter-eyebrow">Stay connected</p>
+          <h2 class="footer__newsletter-title">Stay up to date<br>with our latest work</h2>
+          <form class="footer__form" id="newsletter-form-gallery" novalidate>
+            <input type="email" class="footer__input" placeholder="Your email address"
+              aria-label="Email address for newsletter" autocomplete="email">
+            <button type="submit" class="footer__form-btn">Subscribe →</button>
+          </form>
+        </div>
+        <nav aria-label="Footer navigation">
+          <ul class="footer__nav-list" role="list">
+            <li><a href="index.html"              class="footer__nav-link">Home</a></li>
+            <li><a href="gallery.html"             class="footer__nav-link">Gallery</a></li>
+            <li><a href="led-wall.html"            class="footer__nav-link">LED Wall</a></li>
+            <li><a href="index.html#testimonials"  class="footer__nav-link">Reviews</a></li>
+            <li><a href="index.html#contact"       class="footer__nav-link">Contact</a></li>
+            <li><a href="delivery.html"            class="footer__nav-link">Client Access</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__wordmark">Manju Video</p>
+        <p class="footer__copy">© 2025 Manju Video. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
