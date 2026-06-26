@@ -91,7 +91,7 @@ const defaultTestimonials = [
   },
 ]
 
-export const revalidate = 60 // Revalidate home page every 60 seconds
+export const revalidate = 0 // Always fetch fresh data from Sanity
 
 export default async function Home() {
   // Fetch home page data in parallel

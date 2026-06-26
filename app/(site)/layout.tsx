@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import ScrollReveal from '@/components/ScrollReveal'
 
-export const revalidate = 60 // Revalidate settings every 60 seconds
+export const revalidate = 0 // Always fetch fresh data from Sanity
 
 export default async function SiteLayout({
   children,

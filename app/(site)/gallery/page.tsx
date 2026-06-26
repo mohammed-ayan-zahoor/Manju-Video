@@ -3,7 +3,7 @@ import { galleryPhotosQuery, galleryVideosQuery, siteSettingsQuery } from '@/san
 import GalleryGrid from '@/components/GalleryGrid'
 import VideoGrid from '@/components/VideoGrid'
 
-export const revalidate = 60 // Revalidate page every 60 seconds
+export const revalidate = 0 // Always fetch fresh data from Sanity
 
 export default async function GalleryPage() {
   const [photos, videos, settings] = await Promise.all([

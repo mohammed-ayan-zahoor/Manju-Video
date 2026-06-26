@@ -9,7 +9,7 @@ export const client = createClient({
   projectId,
   dataset,
   apiVersion,
-  useCdn: process.env.NODE_ENV === 'production',
+  useCdn: false, // Always fetch fresh data so CMS changes reflect immediately
 })
 
 const builder = createImageUrlBuilder({ projectId, dataset })

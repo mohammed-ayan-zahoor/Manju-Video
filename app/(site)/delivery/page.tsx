@@ -9,7 +9,7 @@ interface ClientDelivery {
   driveLink: string
 }
 
-export const revalidate = 60 // Revalidate page every 60 seconds
+export const revalidate = 0 // Always fetch fresh data from Sanity
 
 export default async function DeliveryPage() {
   const [deliveries, settings] = await Promise.all([

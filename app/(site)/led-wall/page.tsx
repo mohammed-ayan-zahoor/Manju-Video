@@ -2,7 +2,7 @@ import { client } from '@/sanity/lib/client'
 import { ledPatternsQuery, siteSettingsQuery } from '@/sanity/lib/queries'
 import LedGrid from '@/components/LedGrid'
 
-export const revalidate = 60 // Revalidate page every 60 seconds
+export const revalidate = 0 // Always fetch fresh data from Sanity
 
 export default async function LedWallPage() {
   const [patterns, settings] = await Promise.all([
