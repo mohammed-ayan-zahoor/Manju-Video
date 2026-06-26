@@ -132,92 +132,111 @@ export default async function Home() {
       </section>
 
       {/* 03 · STATEMENT SPLIT — Dark left / Image right */}
-      <section className="statement-split" aria-label="Our philosophy">
-        <div className="statement-split__text section--dark">
-          <p className="t-label reveal">Our philosophy</p>
-          <h2 className="t-display t-display-lg mt-sm reveal reveal-d1" style={{ color: 'var(--text-light)' }}>
-            Capturing moments<br />that last a<br /><em>lifetime</em>
-          </h2>
-          <p className="t-body mt-md reveal reveal-d2">
-            Great photography is about more than the perfect shot. It's about the feeling it evokes — years from now, when you look back and relive the moment exactly as it was.
-          </p>
-          <div className="mt-lg reveal reveal-d3">
-            <Link href="/gallery" className="btn-primary btn-primary--light">
-              View Our Work ↗
-            </Link>
-          </div>
-        </div>
-
-        <div className="statement-split__image">
-          <img
-            src="https://picsum.photos/seed/manju-split/900/700"
-            alt="Photographer at work — behind the lens at an event"
-            loading="lazy"
-          />
-          <div className="play-btn" aria-label="Play showreel (placeholder)" role="button">
-            <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M8 5v14l11-7z" />
-            </svg>
-          </div>
-        </div>
-      </section>
+      {(() => {
+        const philLabel = settings?.philosophyLabel || 'Our Philosophy'
+        const philHeadingRaw = settings?.philosophyHeading || 'Capturing moments that last a |lifetime|'
+        // Split on |word| to render italic spans
+        const philParts = philHeadingRaw.split(/\|([^|]+)\|/)
+        const philBody = settings?.philosophyBody || "Great photography is about more than the perfect shot. It's about the feeling it evokes — years from now, when you look back and relive the moment exactly as it was."
+        return (
+          <section className="statement-split" aria-label={philLabel}>
+            <div className="statement-split__text section--dark">
+              <p className="t-label reveal">{philLabel}</p>
+              <h2 className="t-display t-display-lg mt-sm reveal reveal-d1" style={{ color: 'var(--text-light)' }}>
+                {philParts.map((part: string, i: number) =>
+                  i % 2 === 1 ? <em key={i}>{part}</em> : part.split('\n').map((line: string, j: number) => <span key={j}>{line}{j < part.split('\n').length - 1 && <br />}</span>)
+                )}
+              </h2>
+              <p className="t-body mt-md reveal reveal-d2">{philBody}</p>
+              <div className="mt-lg reveal reveal-d3">
+                <Link href="/gallery" className="btn-primary btn-primary--light">View Our Work ↗</Link>
+              </div>
+            </div>
+            <div className="statement-split__image">
+              {settings?.philosophyImage ? (
+                <SanityImage
+                  asset={settings.philosophyImage}
+                  alt="Photographer at work — behind the lens at an event"
+                  width={900}
+                  height={700}
+                  sizes="50vw"
+                />
+              ) : (
+                <img
+                  src="https://picsum.photos/seed/manju-split/900/700"
+                  alt="Photographer at work — behind the lens at an event"
+                  loading="lazy"
+                />
+              )}
+              <div className="play-btn" aria-label="Play showreel" role="button">
+                <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </div>
+            </div>
+          </section>
+        )
+      })()}
 
       {/* 04 · CANDIDATE THEMES — Cream, 2 large cards */}
-      <section className="themes section--light" aria-labelledby="themes-title">
-        <div className="container">
-          <header className="themes__header reveal">
-            <p className="t-label">Candidate Gallery</p>
-            <h2 className="t-display t-display-md mt-sm" id="themes-title">
-              Explore our themes
-            </h2>
-            <p className="t-body mt-sm">
-              Two curated styles to present your best, most authentic self — whether you prefer classic elegance or a contemporary editorial look.
-            </p>
-          </header>
-
-          <div className="themes__grid">
-            <Link href="/gallery" className="theme-card reveal" id="theme-card-1" aria-label="View Classic Portrait theme gallery">
-              <img
-                src="https://picsum.photos/seed/manju-theme-1/800/1000"
-                alt="Classic Portrait — candidate photography placeholder"
-                loading="lazy"
-              />
-              <div className="theme-card__overlay" aria-hidden="true"></div>
-              <div className="theme-card__content">
-                <p className="theme-card__num">Theme 01</p>
-                <h3 className="theme-card__title">Classic Portrait</h3>
-                <span className="btn-primary mt-sm" style={{ pointerEvents: 'none' }} aria-hidden="true">
-                  View Gallery ↗
-                </span>
+      {(() => {
+        const sanityCards = settings?.themeCards || []
+        const defaultCards = [
+          { title: 'Classic Portrait', image: null, seed: 'manju-theme-1' },
+          { title: 'Contemporary Editorial', image: null, seed: 'manju-theme-2' },
+        ]
+        const cards = sanityCards.length > 0 ? sanityCards : defaultCards
+        return (
+          <section className="themes section--light" aria-labelledby="themes-title">
+            <div className="container">
+              <header className="themes__header reveal">
+                <p className="t-label">{settings?.themesLabel || 'Candidate Gallery'}</p>
+                <h2 className="t-display t-display-md mt-sm" id="themes-title">
+                  {settings?.themesHeading || 'Explore our themes'}
+                </h2>
+                <p className="t-body mt-sm">
+                  {settings?.themesSubtext || 'Two curated styles to present your best, most authentic self — whether you prefer classic elegance or a contemporary editorial look.'}
+                </p>
+              </header>
+              <div className="themes__grid">
+                {cards.map((card: any, idx: number) => (
+                  <Link
+                    key={idx}
+                    href="/gallery"
+                    className={`theme-card reveal${idx > 0 ? ` reveal-d${idx + 1}` : ''}`}
+                    id={`theme-card-${idx + 1}`}
+                    aria-label={`View ${card.title} theme gallery`}
+                  >
+                    {card.image ? (
+                      <SanityImage asset={card.image} alt={card.title} width={800} height={1000} sizes="50vw" />
+                    ) : (
+                      <img
+                        src={`https://picsum.photos/seed/${card.seed || `manju-theme-${idx + 1}`}/800/1000`}
+                        alt={`${card.title} — theme placeholder`}
+                        loading="lazy"
+                      />
+                    )}
+                    <div className="theme-card__overlay" aria-hidden="true"></div>
+                    <div className="theme-card__content">
+                      <p className="theme-card__num">Theme {String(idx + 1).padStart(2, '0')}</p>
+                      <h3 className="theme-card__title">{card.title}</h3>
+                      <span className="btn-primary mt-sm" style={{ pointerEvents: 'none' }} aria-hidden="true">View Gallery ↗</span>
+                    </div>
+                  </Link>
+                ))}
               </div>
-            </Link>
-
-            <Link href="/gallery" className="theme-card reveal reveal-d2" id="theme-card-2" aria-label="View Contemporary Editorial theme gallery">
-              <img
-                src="https://picsum.photos/seed/manju-theme-2/800/1000"
-                alt="Contemporary Editorial — candidate photography placeholder"
-                loading="lazy"
-              />
-              <div className="theme-card__overlay" aria-hidden="true"></div>
-              <div className="theme-card__content">
-                <p className="theme-card__num">Theme 02</p>
-                <h3 className="theme-card__title">Contemporary<br />Editorial</h3>
-                <span className="btn-primary mt-sm" style={{ pointerEvents: 'none' }} aria-hidden="true">
-                  View Gallery ↗
-                </span>
-              </div>
-            </Link>
-          </div>
-        </div>
-      </section>
+            </div>
+          </section>
+        )
+      })()}
 
       {/* 05 · LED WALL TEASER — Dark, edge-to-edge 3-image row */}
       <section className="led-teaser section--dark" aria-labelledby="led-teaser-title">
         <header className="led-teaser__header">
           <div className="reveal">
-            <p className="t-label">LED Wall Rental</p>
+            <p className="t-label">{settings?.ledTeaserLabel || 'LED Wall Rental'}</p>
             <h2 className="t-display t-display-md mt-sm" style={{ color: 'var(--text-light)' }} id="led-teaser-title">
-              Make your event<br />unforgettable
+              {(settings?.ledTeaserHeading || 'Make your event unforgettable').replace(' unforgettable', '').trim()}<br />unforgettable
             </h2>
           </div>
           <Link href="/led-wall" className="btn-primary btn-primary--light reveal reveal-d2">
@@ -315,15 +334,15 @@ export default async function Home() {
             <div className="cta-band__text reveal">
               <p className="t-label">Get in touch</p>
               <h2 className="t-display t-display-lg mt-sm" style={{ color: 'var(--text-light)' }} id="cta-title">
-                Ready to create<br />something beautiful?
+                {settings?.ctaHeading || 'Ready to create something beautiful?'}
               </h2>
               <p className="cta-band__sub">
-                Whether it's a wedding, corporate function, or a candidate shoot — let's talk about how we can make it extraordinary.
+                {settings?.ctaSubtext || "Whether it's a wedding, corporate function, or a candidate shoot — let's talk about how we can make it extraordinary."}
               </p>
             </div>
             <div className="reveal reveal-d2">
               <a href={`mailto:${settings?.email || 'info@manjuvideo.com'}`} className="btn-primary btn-primary--light">
-                Book a Session Now ↗
+                {settings?.ctaButtonText || 'Book a Session Now ↗'}
               </a>
             </div>
           </div>

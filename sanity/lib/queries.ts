@@ -4,7 +4,20 @@ import { groq } from 'next-sanity'
 export const siteSettingsQuery = groq`*[_type == "siteSettings"][0]{
   email,
   instagram,
-  footerText
+  footerText,
+  philosophyLabel,
+  philosophyHeading,
+  philosophyBody,
+  philosophyImage,
+  themesLabel,
+  themesHeading,
+  themesSubtext,
+  themeCards[]{ title, image },
+  ledTeaserLabel,
+  ledTeaserHeading,
+  ctaHeading,
+  ctaSubtext,
+  ctaButtonText
 }`
 
 // Fetch hero carousel slides
